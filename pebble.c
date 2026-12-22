@@ -1,14 +1,14 @@
 #include <stdio.h>
 
-void print_bar(void);			    /* Print a separating bar */
-void gen_grid(char grid[][25], int, int);   /* Fills the grid with whitespaces ' ' */
-void show_grid(char grid[][25], int, int);  /* Prints the grid */
+void print_bar(void);			    
+void gen_grid(char grid[][25], int, int);  
+void show_grid(char grid[][25], int, int); 
 
 int main(int argc, char *argv[]){
 	int width, height, x, y;
 	char grid[160][25];
 
-	do{ /* If the width is too big, the program will ask for another value */
+	do{ 
 		printf("Grid width: ");
 		scanf("%d", &width);
 
@@ -16,7 +16,7 @@ int main(int argc, char *argv[]){
 			puts("Invalid width value");
 	}while(width < 1 || width > 25);
 
-	do{ /* Same as the previous */
+	do{ 
 		printf("Grid height: ");
 		scanf("%d", &height);
 
